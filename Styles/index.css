@@ -20,10 +20,12 @@ main header {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
+  min-width: 30%;
 }
 main header nav {
   background-color: #1b1b1b;
-  width:70%;
+  width: 70%;
   min-height: 10vh;
   display: flex;
   justify-content: center;
@@ -35,6 +37,8 @@ main header nav .links {
   align-items: center;
   justify-content: center;
   gap: 70px;
+  flex-wrap: wrap;
+  min-width: 300px;
 }
 main header nav .links a {
   text-decoration: none;
@@ -54,64 +58,686 @@ main header nav .links .icons {
   align-items: center;
   gap: 20px;
 }
-main section .herosection{
-min-height: 90vh;
-width: 100%;
-display: flex;
-align-items: center;
-justify-content: space-evenly;
-gap: 60px;
+main section .herosection {
+  min-height: 90vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 60px;
+  flex-wrap: wrap-reverse;
+  padding: 20px;
 }
-main section .herosection .herosectionhedding{
-    color: #FFFFFF;
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    flex: 1;  
-    max-width: 520px;
+main section .herosection .herosectionhedding {
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex: 1;
+  max-width: 520px;
 }
-main section .herosection .herosectionhedding h1{
-    font-family:'Raleway';
-    font-size: 44px;
-    font-weight: 800;
+main section .herosection .herosectionhedding h1 {
+  font-family: "Raleway";
+  font-size: 44px;
+  font-weight: 800;
 }
-main section .herosection .herosectionhedding p{
-    font-family: 'Inter';
-    font-weight: 400;
-    font-size: 14px;
-    color: #9C9C9C;
-    gap: 4px;
-    text-align: justify;
+main section .herosection .herosectionhedding p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  gap: 4px;
+  text-align: justify;
 }
-main section .herosection .herosectionhedding button{
-    width: fit-content;
-    background-color: #3F8E00;
-    border: 1px #62BA1B;
-    padding: 21px 64px;
-    display: flex;
-    gap: 10px;
-    font-family: 'Inter';
-    box-shadow: 0px 8px 30px 0 #3F8E0080;
-    border-radius: 4px;
-    color: #FFFFFF;
-    size: 16px;
-    font-weight: 700;
+main section .herosection .herosectionhedding button {
+  width: fit-content;
+  background-color: #3f8e00;
+  border: 1px #62ba1b;
+  padding: 21px 64px;
+  display: flex;
+  gap: 10px;
+  font-family: "Inter";
+  box-shadow: 0px 8px 30px 0 #3f8e0080;
+  border-radius: 4px;
+  color: #ffffff;
+  size: 16px;
+  font-weight: 700;
 }
-main section .herosection .herosectionhedding button:hover{
-    cursor: pointer;
-    opacity: 0.7;
-    transition: all 0.2s ease-out;
+main section .herosection .herosectionhedding button:hover {
+  cursor: pointer;
+  opacity: 0.7;
+  transition: all 0.2s ease-out;
+}
+.bottomofherosection {
+  padding-bottom: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 main section .herosection .herosectionimage {
   width: 350px;
   height: 350px;
-  flex-shrink: 0;
 }
-main section .bottomofherosection .links{
+main section .bottomofherosection .links {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 20px;
   flex-wrap: wrap;
   min-width: 300px;
+}
+main section .bottomofherosection .links img:hover {
+  opacity: 0.7;
+  cursor: pointer;
+  transition: all 0.2s ease-out;
+}
+.CaseStudies {
+  width: 100%;
+  min-height: 30vh;
+}
+.CaseStudies .hedding {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+  gap: 10px;
+}
+.CaseStudies .hedding h1 {
+  font-family: "Raleway";
+  font-size: 34px;
+  font-weight: 800;
+}
+.CaseStudies .hedding p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  text-align: center;
+  word-spacing: 5px;
+}
+.Fintech {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap-reverse;
+}
+.Fintech .heddingfintech {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 520px;
+}
+.Fintech .heddingfintech .ftech {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 12px;
+  color: #ffa217;
+  line-height: 24px;
+  gap: 4px;
+  border: 1px none;
+  padding: 1px 10px 1px 10px;
+  border-radius: 60px;
+  background-color: #fff6e9;
+  width: fit-content;
+}
+.Fintech .heddingfintech h1 {
+  font-family: "Raleway";
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 100%;
+}
+.Fintech .heddingfintech p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  text-align: justify;
+}
+.Fintech .heddingfintech button {
+  width: fit-content;
+  background-color: #ffa217;
+  border: 1px none;
+  padding: 10px 24px;
+  font-family: "Inter";
+  border-radius: 4px;
+  color: #ffffff;
+  display: flex;
+  gap: 10px;
+  font-weight: 700;
+}
+.Fintech .heddingfintech button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+.EdTech {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.EdTech .heddingEdTech {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 520px;
+}
+.EdTech .heddingEdTech .edtech {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 12px;
+  color: #000aff;
+  line-height: 24px;
+  gap: 4px;
+  border: 1px none;
+  padding: 1px 10px 1px 10px;
+  border-radius: 60px;
+  background-color: #d0e6ff;
+  width: fit-content;
+}
+.EdTech .heddingEdTech h1 {
+  font-family: "Raleway";
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 100%;
+}
+.EdTech .heddingEdTech p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  text-align: justify;
+}
+.EdTech .heddingEdTech button {
+  width: fit-content;
+  background-color: #000aff;
+  border: 1px none;
+  padding: 10px 24px;
+  font-family: "Inter";
+  border-radius: 4px;
+  color: #ffffff;
+  display: flex;
+  gap: 10px;
+  font-weight: 700;
+  box-shadow: 0px 8px 30px #000aff1a;
+}
+.EdTech .heddingEdTech button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+.Pharma {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap-reverse;
+}
+.Pharma .heddingPharma {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 520px;
+}
+.Pharma .heddingPharma .Pha {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 12px;
+  color: #2ab090;
+  line-height: 24px;
+  gap: 4px;
+  border: 1px none;
+  padding: 1px 10px 1px 10px;
+  border-radius: 60px;
+  background-color: #e0fff8;
+  width: fit-content;
+}
+.Pharma .heddingPharma h1 {
+  font-family: "Raleway";
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 100%;
+}
+.Pharma .heddingPharma p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  text-align: justify;
+}
+.Pharma .heddingPharma button {
+  width: fit-content;
+  background-color: #2ab090;
+  border: 1px none;
+  padding: 10px 24px;
+  font-family: "Inter";
+  border-radius: 4px;
+  color: #ffffff;
+  display: flex;
+  gap: 10px;
+  font-weight: 700;
+  box-shadow: 0px 8px 30px #2ab0901a;
+}
+.Pharma .heddingPharma button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+.Testimonials {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #080808;
+}
+.Testimonials .hedding {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+  gap: 10px;
+}
+.Testimonials .hedding h1 {
+  font-family: "Raleway";
+  font-size: 34px;
+  font-weight: 800;
+  color: white;
+}
+.Testimonials .hedding p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  text-align: center;
+  word-spacing: 5px;
+  padding-bottom: 60px;
+}
+.Testimonials .Clientsection .clientcontenar1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.Testimonials .Clientsection .clientcontenar1 .Client {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  max-width: 500px;
+}
+.Testimonials .Clientsection .clientcontenar1 .Client p {
+  font-family: "Inter";
+  font-weight: 400;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  font-size: 14px;
+  text-align: justify;
+  width: 300px;
+}
+.Testimonials .Clientsection .clientcontenar1 .Client .clientimage {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.Testimonials .Clientsection .clientcontenar1 .Client .clientimage h1 {
+  font-family: "Raleway";
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  line-height: 100%;
+}
+.Testimonials .Clientsection .clientcontenar2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+.Testimonials .Clientsection .clientcontenar2 .Client {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  max-width: 500px;
+}
+.Testimonials .Clientsection .clientcontenar2 .Client p {
+  font-family: "Inter";
+  font-weight: 400;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  font-size: 14px;
+  text-align: justify;
+  width: 300px;
+}
+.Testimonials .Clientsection .clientcontenar2 .Client .clientimage {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.Testimonials .Clientsection .clientcontenar2 .Client .clientimage h1 {
+  font-family: "Raleway";
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  line-height: 100%;
+}
+.RecentWork {
+  width: 100%;
+  min-height: 70vh;
+}
+.RecentWork .hedding {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+  gap: 10px;
+}
+.RecentWork .hedding h1 {
+  font-family: "Raleway";
+  font-size: 34px;
+  font-weight: 800;
+}
+.RecentWork .hedding p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 1%;
+}
+.RecentWork .conterar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.RecentWork .conterar .conterarA {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  max-width: 500px;
+}
+.RecentWork .conterar .conterarA .heddingcontenar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.RecentWork .conterar .conterarA .heddingcontenar p {
+  font-family: "Inter";
+  font-weight: 400;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  font-size: 14px;
+  text-align: justify;
+}
+.RecentWork .conterar .conterarA .heddingcontenar button {
+  width: fit-content;
+  background-color: #3f8e00;
+  border: 1px #62ba1b;
+  padding: 10px 24px;
+  display: flex;
+  gap: 10px;
+  font-family: "Inter";
+  box-shadow: 0px 8px 30px 0 #3f8e0080;
+  border-radius: 4px;
+  color: #ffffff;
+  size: 16px;
+  font-weight: 700;
+}
+.RecentWork .conterar .conterarA .heddingcontenar button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+.RecentWork .conterar .conterarB {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  max-width: 500px;
+}
+.RecentWork .conterar .conterarB .heddingcontenar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.RecentWork .conterar .conterarB .heddingcontenar p {
+  font-family: "Inter";
+  font-weight: 400;
+  color: #9c9c9c;
+  line-height: 24px;
+  gap: 4px;
+  font-size: 14px;
+  text-align: justify;
+  width: 300px;
+}
+.RecentWork .conterar .conterarB .heddingcontenar button {
+  width: fit-content;
+  background-color: #3f8e00;
+  border: 1px #62ba1b;
+  padding: 10px 24px;
+  display: flex;
+  gap: 10px;
+  font-family: "Inter";
+  box-shadow: 0px 8px 30px 0 #3f8e0080;
+  border-radius: 4px;
+  color: #ffffff;
+  size: 16px;
+  font-weight: 700;
+}
+.RecentWork .conterar .conterarB .heddingcontenar button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+footer {
+  width: 100%;
+  min-height: 90vh;
+  background-color: #080808;
+}
+footer .divfooter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+footer .divfooter .heddingfooter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 25vh;
+}
+footer .divfooter .heddingfooter h1 {
+  font-family: "Raleway";
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffffff;
+}
+footer .divfooter .heddingfooter p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 1%;
+}
+
+footer .divfooter .footerinput form label {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 1%;
+  margin-bottom: 5px;
+}
+footer .divfooter .footerinput form input {
+  width: 300px;
+  height: 40px;
+  border-radius: 4px;
+  border: 1px solid #9c9c9c;
+  background-color: #ffffff;
+  color: #ffffff;
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  letter-spacing: 1%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+footer .divfooter .footerinput form textarea {
+  width: 300px;
+  height: 100px;
+  border-radius: 4px;
+  border: 1px solid #9c9c9c;
+  background-color: #ffffff;
+  color: #ffffff;
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  letter-spacing: 1%;
+  margin-bottom: 15px;
+}
+footer .divfooter button {
+  background-color: #3f8e00;
+  border: 1px #62ba1b;
+  padding: 20px 120px;
+  display: flex;
+  gap: 10px;
+  font-family: "Inter";
+  box-shadow: 0px 8px 30px 0 #3f8e0080;
+  border-radius: 4px;
+  color: #ffffff;
+  size: 14px;
+  font-weight: 700;
+  line-height: 100%;
+}
+footer .divfooter button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-out;
+}
+.pragrafhe {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 14px;
+  color: #9c9c9c;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 1%;
+  width: 100%;
+  min-height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b1b1b;
+}
+
+/* ── Hamburger — Checkbox Hack ── */
+#menuToggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: #9c9c9c;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* X animation عند الفتح */
+#menuToggle:checked + .hamburger span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+#menuToggle:checked + .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+#menuToggle:checked + .hamburger span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+  main header nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    width: 100%;
+    border-radius: 0;
+    min-height: 56px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  main header nav .links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    padding: 12px 24px 20px;
+    min-width: unset;
+  }
+
+  /* تظهر القائمة عند الضغط */
+  #menuToggle:checked ~ .links {
+    display: flex;
+  }
+
+  main header nav .links a {
+    padding: 10px 0;
+    font-size: 15px;
+    width: 100%;
+    border-bottom: 1px solid #2a2a2a;
+  }
+
+  main header nav .links .icons {
+    padding-top: 14px;
+  }
 }
